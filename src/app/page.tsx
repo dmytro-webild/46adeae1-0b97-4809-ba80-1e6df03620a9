@@ -89,15 +89,15 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/clear-water-surface_1203-1716.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/clear-water-surface_1203-1716.jpg?_wi=1",
           imageAlt: "Panorama mozzafiato del litorale al tramonto, con ombrelloni e lettini lussuosi",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/setting-banquet-food-empty-elegant_1203-5687.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/setting-banquet-food-empty-elegant_1203-5687.jpg?_wi=1",
           imageAlt: "Vista aerea di uno stabilimento balneare ben organizzato con file di ombrelloni colorati",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-shot-ocean-sea-coast-with-wooden-small-bridge-blue-sky_181624-47968.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-shot-ocean-sea-coast-with-wooden-small-bridge-blue-sky_181624-47968.jpg?_wi=1",
           imageAlt: "Una persona che si rilassa su una sedia a sdraio in spiaggia, leggendo un libro",
         },
         {
@@ -163,7 +163,7 @@ export default function LandingPage() {
               imageAlt: "Interfaccia olografica di un assistente AI futuristico.",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/clear-water-surface_1203-1716.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/clear-water-surface_1203-1716.jpg?_wi=2",
           imageAlt: "futuristic AI interface holographic assistant",
         },
         {
@@ -180,7 +180,7 @@ export default function LandingPage() {
               imageAlt: "Sistema di prenotazione automatizzato su tablet.",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/setting-banquet-food-empty-elegant_1203-5687.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/setting-banquet-food-empty-elegant_1203-5687.jpg?_wi=2",
           imageAlt: "futuristic AI interface holographic assistant",
         },
         {
@@ -197,7 +197,7 @@ export default function LandingPage() {
               imageAlt: "Animazioni visive che migliorano l'atmosfera in spiaggia.",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-shot-ocean-sea-coast-with-wooden-small-bridge-blue-sky_181624-47968.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-shot-ocean-sea-coast-with-wooden-small-bridge-blue-sky_181624-47968.jpg?_wi=2",
           imageAlt: "futuristic AI interface holographic assistant",
         },
       ]}
