@@ -57,7 +57,7 @@ export default function LandingPage() {
   <div id="home" data-section="home">
       <HeroBillboardGallery
       background={{
-        variant: "plain"}}
+        variant: "radial-gradient"}}
       title="Benvenuti al Paradiso: Stabilimento Balneare Tivoli"
       description="Scopri un'esperienza balneare senza precedenti, arricchita da consulenza AI personalizzata, animazioni coinvolgenti e automazioni intelligenti per la tua massima tranquillità e divertimento."
       buttons={[
@@ -80,13 +80,13 @@ export default function LandingPage() {
         {
           imageSrc: "http://img.b2bpic.net/free-photo/two-women-swinging-swing-beach-sea-beach-vacation-with-friend_169016-67523.jpg",          imageAlt: "Bambini che giocano sulla sabbia, costruendo castelli, simbolo di divertimento in famiglia"},
       ]}
-      mediaAnimation="opacity"
+      mediaAnimation="slide-up"
     />
   </div>
 
   <div id="about" data-section="about">
       <MetricSplitMediaAbout
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       title="Stabilimento Tivoli: L'Eleganza Incontra l'Innovazione"
       description="Da decenni, Stabilimento Tivoli ridefinisce il concetto di vacanza al mare. Con un'eredità di ospitalità e un occhio rivolto al futuro, integriamo ora l'intelligenza artificiale per offrirti un servizio ancora più personalizzato ed efficiente. Goditi il lusso discreto, la bellezza naturale e la tecnologia che anticipa ogni tuo desiderio. Siamo più di una spiaggia; siamo la tua esperienza estiva su misura."
       metrics={[
@@ -106,9 +106,9 @@ export default function LandingPage() {
 
   <div id="features" data-section="features">
       <FeatureCardTwentyFive
-      animationType="slide-up"
+      animationType="depth-3d"
       textboxLayout="default"
-      useInvertedBackground={true}
+      useInvertedBackground={false}
       features={[
         {
           title: "Assistente AI Personalizzato",          description: "Chiedi consigli, prenota servizi o scopri eventi con il nostro assistente virtuale, sempre disponibile per personalizzare la tua giornata in spiaggia.",          icon: Lightbulb,
@@ -145,10 +145,10 @@ export default function LandingPage() {
 
   <div id="services" data-section="services">
       <ProductCardFour
-      animationType="slide-up"
+      animationType="blur-reveal"
       textboxLayout="default"
       gridVariant="uniform-all-items-equal"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       products={[
         {
           id: "sunbed",          name: "Lettini e Ombrelloni",          price: "Da €15/giorno",          variant: "Comfort Classico",          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-umbrella-chair-around-beach-sea-ocean-with-blue-sky-travel_74190-9238.jpg",          imageAlt: "Lettino di lusso con ombrellone sulla sabbia dorata."},
@@ -172,7 +172,7 @@ export default function LandingPage() {
       <PricingCardNine
       animationType="scale-rotate"
       textboxLayout="default"
-      useInvertedBackground={true}
+      useInvertedBackground={false}
       plans={[
         {
           id: "daily",          title: "Pass Giornaliero Standard",          price: "€30",          period: "/giorno",          features: [
@@ -201,7 +201,7 @@ export default function LandingPage() {
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardThirteen
       textboxLayout="default"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       testimonials={[
         {
           id: "1",          name: "Sofia Rossi",          handle: "@sofia.travels",          testimonial: "Un'oasi di pace! L'assistente AI ha reso la prenotazione e il servizio in spiaggia incredibilmente facili. Torneremo sicuramente!",          rating: 5,
@@ -229,18 +229,19 @@ export default function LandingPage() {
   <div id="social-proof" data-section="social-proof">
       <SocialProofOne
       textboxLayout="default"
-      useInvertedBackground={true}
+      useInvertedBackground={false}
       names={[
         "Luxury Travel Co.",        "Green Beach Alliance",        "Gourmet Delights Catering",        "AquaSport Adventures",        "Coastline Living Magazine",        "Eventi Perfetti",        "Ente del Turismo Locale"]}
       title="I Nostri Partner di Eccellenza"
       description="Collaboriamo con i migliori per garantire un'esperienza di alta qualità in ogni aspetto del tuo soggiorno."
+      speed={30}
     />
   </div>
 
   <div id="faq" data-section="faq">
       <FaqBase
       textboxLayout="default"
-      useInvertedBackground={false}
+      useInvertedBackground={true}
       faqs={[
         {
           id: "faq-1",          title: "Come funziona l'assistente AI per le prenotazioni?",          content: "Il nostro assistente AI ti permette di prenotare ombrelloni, lettini, tavoli al ristorante e attività direttamente tramite chat o vocalmente. Ti guiderà passo dopo passo e ti offrirà consigli personalizzati in base alle tue preferenze."},
@@ -261,9 +262,9 @@ export default function LandingPage() {
 
   <div id="contact" data-section="contact">
       <ContactCenter
-      useInvertedBackground={true}
+      useInvertedBackground={false}
       background={{
-        variant: "plain"}}
+        variant: "sparkles-gradient"}}
       tag="Contattaci"
       title="Parla con Noi o Chiedi all'Assistente AI"
       description="Hai domande, suggerimenti o vuoi prenotare un'esperienza indimenticabile? Siamo qui per aiutarti. Invia un messaggio o lasciati guidare dal nostro assistente AI per risposte immediate."
